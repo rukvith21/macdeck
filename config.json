@@ -1,0 +1,91 @@
+{
+  "title": "My MacDeck",
+  "actions": [
+    {
+      "id": "youtube",
+      "label": "YouTube",
+      "icon": "▶️",
+      "type": "url",
+      "target": "https://www.youtube.com"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "icon": "📸",
+      "type": "url",
+      "target": "https://www.instagram.com"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "icon": "⌨️",
+      "type": "url",
+      "target": "https://github.com"
+    },
+    {
+      "id": "safari",
+      "label": "Safari",
+      "icon": "🧭",
+      "type": "app",
+      "target": "Safari"
+    },
+    {
+      "id": "finder",
+      "label": "Finder",
+      "icon": "🗂️",
+      "type": "app",
+      "target": "Finder"
+    },
+    {
+      "id": "terminal",
+      "label": "Terminal",
+      "icon": "▸_",
+      "type": "app",
+      "target": "Terminal"
+    },
+    {
+      "id": "screenshot",
+      "label": "Screenshot",
+      "icon": "📷",
+      "type": "builtin",
+      "target": "screenshot-full"
+    },
+    {
+      "id": "copy",
+      "label": "Copy",
+      "icon": "⧉",
+      "type": "hotkey",
+      "key": "c",
+      "modifiers": ["command"]
+    },
+    {
+      "id": "paste",
+      "label": "Paste",
+      "icon": "📋",
+      "type": "hotkey",
+      "key": "v",
+      "modifiers": ["command"]
+    },
+    {
+      "id": "volume-up",
+      "label": "Volume Up",
+      "icon": "🔊",
+      "type": "builtin",
+      "target": "volume-up"
+    },
+    {
+      "id": "mute",
+      "label": "Mute",
+      "icon": "🔇",
+      "type": "builtin",
+      "target": "mute-toggle"
+    },
+    {
+      "id": "lock",
+      "label": "Lock Mac",
+      "icon": "🔒",
+      "type": "builtin",
+      "target": "lock-screen"
+    }
+  ]
+}

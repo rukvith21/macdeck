@@ -1,0 +1,70 @@
+:root {
+  color-scheme: dark;
+  --bg: #0b0e14;
+  --panel: #171c26;
+  --line: #2b3444;
+  --text: #f5f7fb;
+  --muted: #9099aa;
+  --accent: #7c5cff;
+  --green: #47d18c;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #202744 0, var(--bg) 45%);
+  color: var(--text);
+  -webkit-tap-highlight-color: transparent;
+}
+
+main { max-width: 720px; margin: 0 auto; padding: 26px 18px 40px; }
+header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.eyebrow { margin: 0 0 3px; color: #a695ff; font-size: 11px; font-weight: 800; letter-spacing: 0.16em; }
+h1 { margin: 0; font-size: 31px; letter-spacing: -0.04em; }
+.status { padding: 7px 10px; border: 1px solid var(--line); border-radius: 999px; color: var(--muted); font-size: 12px; }
+.status.online { color: var(--green); border-color: #256e4d; background: #102a20; }
+
+form { display: flex; gap: 9px; margin: 24px 0 18px; }
+input, button { font: inherit; }
+input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  background: #111620;
+  color: var(--text);
+  outline: none;
+}
+input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px rgba(124, 92, 255, 0.18); }
+.go { border: 0; border-radius: 14px; padding: 0 19px; color: white; background: var(--accent); font-weight: 750; }
+
+.deck { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.tile {
+  min-height: 128px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #1e2532, #141923);
+  color: var(--text);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 18px;
+  text-align: left;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  touch-action: manipulation;
+}
+.tile:active { transform: scale(0.97); background: #262e40; }
+.icon { font-size: 32px; line-height: 1; }
+.label { font-size: 16px; font-weight: 750; }
+.message { min-height: 24px; margin: 18px 3px 0; color: var(--muted); font-size: 14px; }
+.message.success { color: var(--green); }
+.message.error { color: #ff7d86; }
+
+@media (min-width: 560px) {
+  .deck { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
