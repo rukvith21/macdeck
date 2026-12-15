@@ -1,5 +1,6 @@
 # MacDeck
 
+
 MacDeck turns an old Android phone into a wireless shortcut deck for macOS. A
 button can open an app or website, send a keyboard shortcut, take a screenshot,
 control volume, lock the Mac, or run a workflow from Apple's Shortcuts app. It
